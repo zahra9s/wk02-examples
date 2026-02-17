@@ -1,0 +1,2 @@
+# Ignore ALL .DS_Store files (macOS specific issue)
+**/.DS_Store

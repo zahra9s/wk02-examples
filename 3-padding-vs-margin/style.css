@@ -1,0 +1,25 @@
+.container {
+  /* Don't worry about flexbox yet */
+  display: flex;
+  border: 2px dashed;
+  border-radius: 15px;
+  width: 50vw;
+
+  /* What happens when we increase these? */
+  padding: .5rem;       /* Original: .5rem   */
+  margin: 1.25rem auto; /* Original: 1.25rem auto */
+}
+
+.item {
+  /* basic styling */
+  border-radius: 15px;
+  border: 2px solid;
+  background-color: #f1f1f1;
+  width: 5rem;
+  height: 8rem;
+  text-align: center;
+
+  /* What happens when we increase these? */
+  padding: .75rem; /* Original: .75rem */
+  margin: 1rem;    /* Original: 1rem   */
+}
